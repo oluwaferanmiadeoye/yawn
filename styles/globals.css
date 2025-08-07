@@ -1,0 +1,185 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 14px;
+  
+  /* Custom YAWN color palette */
+  --charcoal: #222831;
+  --almost-white: #EEEEEE;
+  --accent-yellow: #FFD369;
+  --muted-navy: #393E46;
+  
+  --background: var(--almost-white);
+  --foreground: var(--charcoal);
+  --card: var(--almost-white);
+  --card-foreground: var(--charcoal);
+  --popover: var(--almost-white);
+  --popover-foreground: var(--charcoal);
+  --primary: var(--charcoal);
+  --primary-foreground: var(--almost-white);
+  --secondary: var(--muted-navy);
+  --secondary-foreground: var(--almost-white);
+  --muted: var(--muted-navy);
+  --muted-foreground: var(--almost-white);
+  --accent: var(--accent-yellow);
+  --accent-foreground: var(--charcoal);
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: var(--muted-navy);
+  --input: transparent;
+  --input-background: var(--almost-white);
+  --switch-background: var(--muted-navy);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: var(--accent-yellow);
+  --chart-1: var(--accent-yellow);
+  --chart-2: var(--muted-navy);
+  --chart-3: var(--charcoal);
+  --chart-4: #828282;
+  --chart-5: #666666;
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: var(--charcoal);
+  --foreground: var(--almost-white);
+  --card: var(--charcoal);
+  --card-foreground: var(--almost-white);
+  --popover: var(--charcoal);
+  --popover-foreground: var(--almost-white);
+  --primary: var(--almost-white);
+  --primary-foreground: var(--charcoal);
+  --secondary: var(--muted-navy);
+  --secondary-foreground: var(--almost-white);
+  --muted: var(--muted-navy);
+  --muted-foreground: var(--almost-white);
+  --accent: var(--accent-yellow);
+  --accent-foreground: var(--charcoal);
+  --destructive: #d4183d;
+  --destructive-foreground: var(--almost-white);
+  --border: var(--muted-navy);
+  --input: var(--muted-navy);
+  --ring: var(--accent-yellow);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  
+  /* Custom YAWN colors */
+  --color-charcoal: var(--charcoal);
+  --color-almost-white: var(--almost-white);
+  --color-accent-yellow: var(--accent-yellow);
+  --color-muted-navy: var(--muted-navy);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', 'Work Sans', system-ui, sans-serif;
+  }
+}
+
+/**
+ * Base typography using Anton/Bebas Neue for headlines
+ */
+@import url('https://fonts.googleapis.com/css2?family=Anton:wght@400&family=Inter:wght@400;500;600;700&display=swap');
+
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-family: 'Anton', sans-serif;
+      font-size: 3rem;
+      font-weight: 400;
+      line-height: 1.2;
+      letter-spacing: 0.02em;
+    }
+
+    h2 {
+      font-family: 'Anton', sans-serif;
+      font-size: 2.5rem;
+      font-weight: 400;
+      line-height: 1.2;
+      letter-spacing: 0.02em;
+    }
+
+    h3 {
+      font-family: 'Anton', sans-serif;
+      font-size: 2rem;
+      font-weight: 400;
+      line-height: 1.2;
+      letter-spacing: 0.02em;
+    }
+
+    h4 {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    p {
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 1.6;
+    }
+
+    label {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.875rem;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+
+    button {
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+
+    input {
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}

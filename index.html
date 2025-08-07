@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>$YAWN - The Sleepiest Memecoin</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/config.js"></script>
+
+    <!-- Font Awesome -->
+    <script
+      src="https://kit.fontawesome.com/87ceb389a2.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton:wght@400&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body class="bg-[#EEEEEE]">
+    <!-- Navbar -->
+    <nav
+      class="fixed top-0 left-0 right-0 z-50 bg-[#222831]/95 backdrop-blur-sm border-b border-[#393E46]"
+    >
+      <div
+        class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between"
+      >
+        <div class="flex items-center space-x-3">
+          <img
+            src="/public/images/image1.jpg"
+            alt="YAWN Sloth Mascot"
+            class="w-10 h-10 rounded-full object-cover"
+          />
+          <span class="text-[#EEEEEE] text-xl font-anton tracking-wider"
+            >$YAWN</span
+          >
+        </div>
+
+        <div class="hidden md:flex items-center space-x-8">
+          <a
+            href="#tokenomics"
+            class="text-[#EEEEEE] hover:text-[#FFD369] transition-colors text-sm font-medium"
+          >
+            Tokenomics
+          </a>
+          <a
+            href="#chart"
+            class="text-[#EEEEEE] hover:text-[#FFD369] transition-colors text-sm font-medium"
+          >
+            Chart
+          </a>
+          <a
+            href="#prophecy"
+            class="text-[#EEEEEE] hover:text-[#FFD369] transition-colors text-sm font-medium"
+          >
+            Prophecy
+          </a>
+          <a
+            href="#cult"
+            class="text-[#EEEEEE] hover:text-[#FFD369] transition-colors text-sm font-medium"
+          >
+            The Cult
+          </a>
+        </div>
+
+        <button
+          class="bg-[#FFD369] hover:bg-[#FFD369]/90 text-[#222831] font-medium px-4 py-2 rounded-md"
+        >
+          <a href="https://t.me/+ejKfpMhbjlBjYjc8" target="_blank">
+            Join the Cult</a
+          >
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      class="min-h-screen flex items-center justify-center pt-20 px-6 relative overflow-hidden"
+    >
+      <div class="hero-bg">
+        <div
+          class="parallax-bg bg-gradient-to-b from-[#EEEEEE] to-[#FFD369]/10"
+        ></div>
+        <div class="hero-particles" id="particles"></div>
+      </div>
+      <div class="max-w-4xl mx-auto text-center relative">
+        <!-- Sloth Mascot -->
+        <div class="mb-12">
+          <div class="relative inline-block group cursor-pointer">
+            <img
+              src="/public/images/image1.jpg"
+              alt="YAWN Sloth Mascot"
+              class="w-80 h-80 mx-auto rounded-3xl shadow-2xl mb-8 object-cover floating transform transition-transform duration-500 group-hover:scale-105"
+            />
+            <div
+              class="absolute inset-0 rounded-3xl bg-gradient-to-t from-[#FFD369]/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+            ></div>
+          </div>
+          <div
+            class="flex justify-center items-center gap-6 relative z-10"
+          ></div>
+        </div>
+
+        <h1
+          class="text-6xl md:text-8xl text-[#222831] mb-6 font-anton tracking-wide"
+        >
+          THIS IS $YAWN
+        </h1>
+
+        <p
+          class="text-xl md:text-2xl text-[#393E46] mb-8 max-w-3xl mx-auto font-medium"
+        >
+          Life might actually be a bed of roses, but we're too tired to
+          appreciate it. The coin for people too tired to chase pumps.
+        </p>
+
+        <p class="text-lg text-[#393E46] mb-12 max-w-2xl mx-auto">
+          While everyone else is frantically trading, we're taking a nap. And
+          somehow, that's the strategy that actually works.
+        </p>
+
+        <div
+          class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16"
+        >
+          <button
+            class="bg-[#FFD369] text-[#222831] font-medium px-8 py-6 text-lg rounded-md btn-glow relative overflow-hidden group hover:shadow-lg transition-all duration-300 hover:scale-105"
+          >
+            <a href="https://t.me/+ejKfpMhbjlBjYjc8" target="_blank">
+              Join the Cult</a
+            >
+            <i
+              class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"
+            ></i>
+          </button>
+          <button
+            class="border-2 border-[#222831] text-[#222831] hover:bg-[#222831] hover:text-[#EEEEEE] font-medium px-8 py-6 text-lg rounded-md relative overflow-hidden group hover:shadow-lg transition-all duration-300 hover:scale-105"
+          >
+            <a
+              href="https://coinbook.fun/token/8RZdJajN6pTA32CY3Kw56yqG8TP61NnTdruPgUjfcoin"
+              target="_blank"
+            >
+              View Chart</a
+            >
+            <i
+              class="fas fa-chart-line ml-2 group-hover:translate-x-1 transition-transform duration-300"
+            ></i>
+          </button>
+        </div>
+
+        <div class="text-[#393E46]">
+          <p class="mb-3 font-medium">
+            Contract Address (if we remember to deploy):
+          </p>
+          <code
+            class="bg-[#393E46] text-[#EEEEEE] px-4 py-2 rounded text-sm font-mono"
+          >
+            8RZdJajN6pTA32CY3Kw56yqG8TP61NnTdruPgUjfcoin
+          </code>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tokenomics -->
+    <section id="tokenomics" class="py-20 px-6 relative overflow-hidden">
+      <div class="max-w-6xl mx-auto relative z-10">
+        <h2
+          class="text-5xl md:text-6xl text-[#222831] text-center mb-4 font-anton tracking-wide"
+        >
+          TOKENOMICS
+        </h2>
+        <p class="text-xl text-[#393E46] text-center mb-16 font-medium">
+          How we divided up the money we don't have
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Card 1 -->
+          <div
+            class="bg-[#393E46] p-6 rounded-lg hover:bg-[#393E46]/80 transition-all duration-300 card-hover"
+          >
+            <div class="flex items-center justify-between pb-4">
+              <div class="flex items-center gap-3">
+                <i class="fas fa-gift text-[#FFD369] text-xl"></i>
+                <span class="text-3xl font-anton text-[#EEEEEE]">69%</span>
+              </div>
+            </div>
+            <h4 class="text-[#EEEEEE] mb-3 font-semibold text-lg">
+              Airdropped to holders of nothing
+            </h4>
+            <p class="text-[#EEEEEE]/80 text-sm leading-relaxed">
+              Because why not? Everyone gets a participation trophy.
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="bg-[#393E46] p-6 rounded-lg hover:bg-[#393E46]/80 transition-all duration-300 card-hover"
+          >
+            <div class="flex items-center justify-between pb-4">
+              <div class="flex items-center gap-3">
+                <i class="fas fa-fire text-[#FFD369] text-xl"></i>
+                <span class="text-3xl font-anton text-[#EEEEEE]">20%</span>
+              </div>
+            </div>
+            <h4 class="text-[#EEEEEE] mb-3 font-semibold text-lg">
+              Burned in a ritual fire
+            </h4>
+            <p class="text-[#EEEEEE]/80 text-sm leading-relaxed">
+              We literally set money on fire. This is peak crypto.
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="bg-[#393E46] p-6 rounded-lg hover:bg-[#393E46]/80 transition-all duration-300 card-hover"
+          >
+            <div class="flex items-center justify-between pb-4">
+              <div class="flex items-center gap-3">
+                <i class="fas fa-tools text-[#FFD369] text-xl"></i>
+                <span class="text-3xl font-anton text-[#EEEEEE]">10%</span>
+              </div>
+            </div>
+            <h4 class="text-[#EEEEEE] mb-3 font-semibold text-lg">
+              To the 'Maybe We'll Build Something' fund
+            </h4>
+            <p class="text-[#EEEEEE]/80 text-sm leading-relaxed">
+              For when we eventually feel motivated. Maybe next year.
+            </p>
+          </div>
+
+          <!-- Card 4 -->
+          <div
+            class="bg-[#393E46] p-6 rounded-lg hover:bg-[#393E46]/80 transition-all duration-300 card-hover"
+          >
+            <div class="flex items-center justify-between pb-4">
+              <div class="flex items-center gap-3">
+                <i class="fas fa-cat text-[#FFD369] text-xl"></i>
+                <span class="text-3xl font-anton text-[#EEEEEE]">1%</span>
+              </div>
+            </div>
+            <h4 class="text-[#EEEEEE] mb-3 font-semibold text-lg">
+              For the dev's cat
+            </h4>
+            <p class="text-[#EEEEEE]/80 text-sm leading-relaxed">
+              Mr. Whiskers deserves financial independence. Non-negotiable.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-16 text-center">
+          <p class="text-[#393E46] text-sm">
+            * Percentages are approximate and subject to our mood
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prophecy -->
+    <section
+      id="prophecy"
+      class="py-20 px-6 bg-[#222831] relative overflow-hidden"
+    >
+      <div class="max-w-6xl mx-auto relative z-10">
+        <h2
+          class="text-5xl md:text-6xl text-[#EEEEEE] text-center mb-4 font-anton tracking-wide"
+        >
+          THE PROPHECY
+        </h2>
+        <p class="text-xl text-[#FFD369] text-center mb-16 font-medium">
+          Our master plan (subject to change, cancellation, or complete
+          abandonment)
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Q1 2025 -->
+          <div
+            class="bg-[#393E46] p-8 rounded-lg hover:bg-[#393E46]/80 transition-all duration-300 card-hover"
+          >
+            <div class="flex items-start gap-4">
+              <div class="text-[#FFD369] mt-1">
+                <i class="fas fa-rocket text-2xl"></i>
+              </div>
+              <div class="flex-1">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-[#FFD369] text-sm font-medium"
+                    >Q1 2025</span
+                  >
+                  <i class="fas fa-check-circle text-[#FFD369]"></i>
+                </div>
+                <h4 class="text-[#EEEEEE] text-xl mb-3 font-semibold">
+                  Launch the coin
+                </h4>
+                <p class="text-[#EEEEEE]/80 text-sm leading-relaxed">
+                  Deploy contract. Hope it works. Take a nap.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Q2 2025 -->
+          <div
+            class="bg-[#393E46] p-8 rounded-lg hover:bg-[#393E46]/80 transition-all duration-300 card-hover"
+          >
+            <div class="flex items-start gap-4">
+              <div class="text-[#FFD369] mt-1">
+                <i class="fas fa-brain text-2xl"></i>
+              </div>
+              <div class="flex-1">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-[#FFD369] text-sm font-medium"
+                    >Q2 2025</span
+                  >
+                  <i class="fas fa-clock text-[#FFD369]"></i>
+                </div>
+                <h4 class="text-[#EEEEEE] text-xl mb-3 font-semibold">
+                  Create confusion
+                </h4>
+                <p class="text-[#EEEEEE]/80 text-sm leading-relaxed">
+                  Nobody understands what we're doing. Perfect.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Q3 2025 -->
+          <div
+            class="bg-[#393E46] p-8 rounded-lg hover:bg-[#393E46]/80 transition-all duration-300 card-hover"
+          >
+            <div class="flex items-start gap-4">
+              <div class="text-[#EEEEEE]/60 mt-1">
+                <i class="fas fa-fire text-2xl"></i>
+              </div>
+              <div class="flex-1">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-[#FFD369] text-sm font-medium"
+                    >Q3 2025</span
+                  >
+                </div>
+                <h4 class="text-[#EEEEEE] text-xl mb-3 font-semibold">
+                  Go viral by accident
+                </h4>
+                <p class="text-[#EEEEEE]/80 text-sm leading-relaxed">
+                  Someone screenshots our memes. We become legend.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Q4 2025 -->
+          <div
+            class="bg-[#393E46] p-8 rounded-lg hover:bg-[#393E46]/80 transition-all duration-300 card-hover"
+          >
+            <div class="flex items-start gap-4">
+              <div class="text-[#EEEEEE]/60 mt-1">
+                <i class="fas fa-island-tropical text-2xl"></i>
+              </div>
+              <div class="flex-1">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-[#FFD369] text-sm font-medium"
+                    >Q4 2025</span
+                  >
+                </div>
+                <h4 class="text-[#EEEEEE] text-xl mb-3 font-semibold">
+                  Buy an island or get rugged trying
+                </h4>
+                <p class="text-[#EEEEEE]/80 text-sm leading-relaxed">
+                  Either we're crypto millionaires or we're all unemployed.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-16 text-center">
+          <p class="text-[#EEEEEE]/60 text-sm">
+            <i class="fas fa-exclamation-triangle mr-2"></i>
+            Prophecy accuracy not guaranteed. We might just sleep through it
+            all.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet the Cult -->
+    <section id="cult" class="py-20 px-6 relative overflow-hidden">
+      <div class="max-w-6xl mx-auto relative z-10">
+        <h2
+          class="text-5xl md:text-6xl text-[#222831] text-center mb-4 font-anton tracking-wide"
+        >
+          MEET THE CULT
+        </h2>
+        <p class="text-xl text-[#393E46] text-center mb-16 font-medium">
+          The finest collection of underachievers ever assembled
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Sleepy Steve -->
+          <div
+            class="bg-white border-[#393E46] rounded-lg hover:shadow-lg transition-all duration-300 card-hover"
+          >
+            <div class="p-6 text-center">
+              <div
+                class="w-20 h-20 bg-[#393E46] rounded-full flex items-center justify-center mx-auto mb-4"
+              >
+                <i class="fas fa-bed text-[#FFD369] text-2xl"></i>
+              </div>
+              <h4 class="text-[#222831] text-xl mb-2 font-semibold">
+                Sleepy Steve
+              </h4>
+              <div class="flex items-center justify-center gap-2 mb-4">
+                <i class="fas fa-user-tie text-[#FFD369]"></i>
+                <span class="text-[#393E46] font-medium text-sm"
+                  >Chief Chaos Officer</span
+                >
+              </div>
+              <p class="text-[#393E46] text-sm leading-relaxed">
+                Professional procrastinator. Has never met a deadline he
+                couldn't miss.
+              </p>
+            </div>
+          </div>
+
+          <!-- Lazy Larry -->
+          <div
+            class="bg-white border-[#393E46] rounded-lg hover:shadow-lg transition-all duration-300 card-hover"
+          >
+            <div class="p-6 text-center">
+              <div
+                class="w-20 h-20 bg-[#393E46] rounded-full flex items-center justify-center mx-auto mb-4"
+              >
+                <i class="fas fa-couch text-[#FFD369] text-2xl"></i>
+              </div>
+              <h4 class="text-[#222831] text-xl mb-2 font-semibold">
+                Lazy Larry
+              </h4>
+              <div class="flex items-center justify-center gap-2 mb-4">
+                <i class="fas fa-crown text-[#FFD369]"></i>
+                <span class="text-[#393E46] font-medium text-sm"
+                  >Director of Doing Nothing</span
+                >
+              </div>
+              <p class="text-[#393E46] text-sm leading-relaxed">
+                Perfected the art of maximum effort, minimum work. Our spiritual
+                leader.
+              </p>
+            </div>
+          </div>
+
+          <!-- Tired Tina -->
+          <div
+            class="bg-white border-[#393E46] rounded-lg hover:shadow-lg transition-all duration-300 card-hover"
+          >
+            <div class="p-6 text-center">
+              <div
+                class="w-20 h-20 bg-[#393E46] rounded-full flex items-center justify-center mx-auto mb-4"
+              >
+                <i class="fas fa-moon text-[#FFD369] text-2xl"></i>
+              </div>
+              <h4 class="text-[#222831] text-xl mb-2 font-semibold">
+                Tired Tina
+              </h4>
+              <div class="flex items-center justify-center gap-2 mb-4">
+                <i class="fas fa-brain text-[#FFD369]"></i>
+                <span class="text-[#393E46] font-medium text-sm"
+                  >Head of Horizontal Strategy</span
+                >
+              </div>
+              <p class="text-[#393E46] text-sm leading-relaxed">
+                All our best ideas come to her in dreams. Literally sleeping on
+                the job.
+              </p>
+            </div>
+          </div>
+
+          <!-- Mr. Whiskers -->
+          <div
+            class="bg-white border-[#393E46] rounded-lg hover:shadow-lg transition-all duration-300 card-hover"
+          >
+            <div class="p-6 text-center">
+              <div
+                class="w-20 h-20 bg-[#393E46] rounded-full flex items-center justify-center mx-auto mb-4"
+              >
+                <i class="fas fa-paw text-[#FFD369] text-2xl"></i>
+              </div>
+              <h4 class="text-[#222831] text-xl mb-2 font-semibold">
+                Mr. Whiskers
+              </h4>
+              <div class="flex items-center justify-center gap-2 mb-4">
+                <i class="fas fa-cat text-[#FFD369]"></i>
+                <span class="text-[#393E46] font-medium text-sm"
+                  >Feline Financial Advisor</span
+                >
+              </div>
+              <p class="text-[#393E46] text-sm leading-relaxed">
+                Controls 1% of the supply. Makes all decisions by knocking
+                things off desks.
+              </p>
+            </div>
+          </div>
+
+          <!-- Snooze Sam -->
+          <div
+            class="bg-white border-[#393E46] rounded-lg hover:shadow-lg transition-all duration-300 card-hover"
+          >
+            <div class="p-6 text-center">
+              <div
+                class="w-20 h-20 bg-[#393E46] rounded-full flex items-center justify-center mx-auto mb-4"
+              >
+                <i class="fas fa-clock text-[#FFD369] text-2xl"></i>
+              </div>
+              <h4 class="text-[#222831] text-xl mb-2 font-semibold">
+                Snooze Sam
+              </h4>
+              <div class="flex items-center justify-center gap-2 mb-4">
+                <i class="fas fa-users text-[#FFD369]"></i>
+                <span class="text-[#393E46] font-medium text-sm"
+                  >Community Nap Coordinator</span
+                >
+              </div>
+              <p class="text-[#393E46] text-sm leading-relaxed">
+                Manages our Discord by posting sleep schedules. Peak engagement:
+                never.
+              </p>
+            </div>
+          </div>
+
+          <!-- Drowsy Dave -->
+          <div
+            class="bg-white border-[#393E46] rounded-lg hover:shadow-lg transition-all duration-300 card-hover"
+          >
+            <div class="p-6 text-center">
+              <div
+                class="w-20 h-20 bg-[#393E46] rounded-full flex items-center justify-center mx-auto mb-4"
+              >
+                <i class="fas fa-laptop-code text-[#FFD369] text-2xl"></i>
+              </div>
+              <h4 class="text-[#222831] text-xl mb-2 font-semibold">
+                Drowsy Dave
+              </h4>
+              <div class="flex items-center justify-center gap-2 mb-4">
+                <i class="fas fa-code text-[#FFD369]"></i>
+                <span class="text-[#393E46] font-medium text-sm"
+                  >Technical Debt Specialist</span
+                >
+              </div>
+              <p class="text-[#393E46] text-sm leading-relaxed">
+                Writes code that works just well enough. Debugging is tomorrow's
+                problem.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-16 text-center">
+          <p class="text-[#393E46] text-sm">
+            <i class="fas fa-shield-alt mr-2"></i>
+            All cult members are unpaid volunteers. We can't afford salaries.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#222831] py-16 px-6">
+      <div class="max-w-6xl mx-auto">
+        <!-- Main Footer Content -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+          <!-- Brand Section -->
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <img
+                src="/public/images/image1.jpg"
+                alt="YAWN Sloth Mascot"
+                class="w-12 h-12 rounded-full object-cover"
+              />
+              <span class="text-[#EEEEEE] text-2xl font-anton tracking-wider"
+                >$YAWN</span
+              >
+            </div>
+            <p class="text-[#EEEEEE]/80 text-sm leading-relaxed mb-6">
+              The revolutionary cryptocurrency for people who think revolution
+              sounds exhausting. Join us in our quest to democratize laziness.
+            </p>
+            <div class="flex gap-4">
+              <a
+                href="https://x.com/theyawncoin"
+                target="_blank"
+                class="w-10 h-10 bg-[#393E46] rounded-full flex items-center justify-center text-[#EEEEEE] hover:bg-[#FFD369] hover:text-[#222831] transition-colors"
+              >
+                <i class="fab fa-x-twitter"></i>
+              </a>
+
+              <a
+                href="https://t.me/+ejKfpMhbjlBjYjc8"
+                target="_blank"
+                class="w-10 h-10 bg-[#393E46] rounded-full flex items-center justify-center text-[#EEEEEE] hover:bg-[#FFD369] hover:text-[#222831] transition-colors"
+              >
+                <i class="fab fa-telegram"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h4 class="text-[#EEEEEE] font-semibold mb-4">Quick Links</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="#"
+                  class="text-[#EEEEEE]/80 text-sm hover:text-[#FFD369] transition-colors"
+                >
+                  Whitepaper (When We Write One)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#tokenomics"
+                  class="text-[#EEEEEE]/80 text-sm hover:text-[#FFD369] transition-colors"
+                >
+                  Tokenomics
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#prophecy"
+                  class="text-[#EEEEEE]/80 text-sm hover:text-[#FFD369] transition-colors"
+                >
+                  The Prophecy
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#cult"
+                  class="text-[#EEEEEE]/80 text-sm hover:text-[#FFD369] transition-colors"
+                >
+                  Meet the Cult
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div>
+            <h4 class="text-[#EEEEEE] font-semibold mb-4">Get In Touch</h4>
+            <div class="space-y-3">
+              <div class="flex items-center gap-3">
+                <i class="fas fa-envelope text-[#FFD369]"></i>
+                <span class="text-[#EEEEEE]/80 text-sm">hello@yawn.crypto</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <i class="fas fa-map-marker-alt text-[#FFD369]"></i>
+                <span class="text-[#EEEEEE]/80 text-sm"
+                  >Somewhere in the metaverse</span
+                >
+              </div>
+              <div class="flex items-center gap-3">
+                <i class="fas fa-clock text-[#FFD369]"></i>
+                <span class="text-[#EEEEEE]/80 text-sm"
+                  >Available: Never (we're sleeping)</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="border-t border-[#393E46] pt-8">
+          <!-- Troll Lawyer Legal Section -->
+          <div class="mb-8">
+            <h4 class="text-[#FFD369] font-semibold mb-4 text-center">
+              <i class="fas fa-gavel mr-2"></i>
+              LEGAL DISCLAIMERS (Written by our pet lawyer)
+            </h4>
+            <div
+              class="text-[#EEEEEE]/70 text-xs leading-relaxed max-w-4xl mx-auto"
+            >
+              <p class="mb-3">
+                <strong>Investment Warning:</strong> $YAWN is not financial
+                advice. We barely know what we're doing. Investing in memecoins
+                is like betting on your ability to stay awake during a boring
+                movie – odds are not in your favor.
+              </p>
+              <p class="mb-3">
+                <strong>No Promises:</strong> We promise absolutely nothing
+                except mild entertainment and possible regret. Any roadmap items
+                may be delayed, cancelled, or forgotten about entirely when we
+                take our afternoon nap.
+              </p>
+              <p class="mb-3">
+                <strong>Risk Disclosure:</strong> You could lose all your money.
+                You could also become inexplicably wealthy. We honestly have no
+                idea which will happen first. Crypto is weird like that.
+              </p>
+              <p>
+                <strong>Regulatory Compliance:</strong> We comply with all
+                applicable laws in whatever jurisdiction we happen to be napping
+                in at the time. Legal challenges will be met with confused
+                stares and yawning.
+              </p>
+            </div>
+          </div>
+
+          <!-- Copyright -->
+          <div class="text-center">
+            <p class="text-[#EEEEEE]/60 text-sm">
+              <i class="fas fa-copyright mr-1"></i>
+              2025 $YAWN. All rights reserved (if we remember to file the
+              paperwork).
+            </p>
+            <p class="text-[#EEEEEE]/40 text-xs mt-2">
+              Built with caffeine-free energy and maximum laziness.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Smooth Scroll and Animations -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
